@@ -1,0 +1,176 @@
+body {
+    background-color: #ffffff; 
+    color: #d4af37;           
+    font-family: "Cairo", sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+}
+
+/* ================== Navbar ================== */
+.navbar {
+    background-color: #2b2b2b; 
+    border-bottom: 2px solid #2b2b2b; 
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.navbar a,
+.navbar .navbar-brand {
+    color: #d4af37; 
+    font-weight: 600;
+    text-decoration: none;
+}
+.navbar a:hover {
+    color: #2b2b2b;
+}
+
+/* ================== Sidebar ================== */
+.sidebar {
+    background-color: #2b2b2b; 
+    min-height: 100vh;
+    width: 250px;
+    position: fixed;
+    top: 56px; 
+    left: 0;
+    padding: 25px 20px;
+    border-right: 2px solid #2b2b2b; 
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+.sidebar h5 {
+    color: #d4af37;
+    margin-bottom: 25px;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+.sidebar a {
+    display: block;
+    color: #d4af37;
+    text-decoration: none;
+    margin: 12px 0;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: rgba(0,0,0,0.05);
+    color: #d4af37;
+}
+
+/* ================== Main Content ================== */
+.main-content {
+    margin-left: 250px;
+    padding: 35px 40px;
+    margin-top: 60px;
+    transition: all 0.3s ease;
+    background-color: #ffffff; 
+}
+
+/* ================== Cards ================== */
+.card-stat,
+.chart-card {
+    background-color: #ffffff; 
+    border-left: 5px solid #d4af37; 
+    box-shadow: 0 4px 12px #2b2b2b;
+    padding: 25px 20px;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.card-stat:hover,
+.chart-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+.card-stat h6 {
+    color: #2b2b2b;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.card-stat h3 {
+    color: #2b2b2b;
+    font-weight: 700;
+}
+.chart-card h6 {
+    color: #2b2b2b;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.chart-card p {
+    color: #2b2b2b;
+    font-size: 0.9rem;
+}
+
+/* ================== Footer ================== */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffffff; 
+    color: #2b2b2b;           
+    border-top: 2px solid #ffffff; 
+    position: fixed;
+    bottom: 0;
+    left: 250px;
+    width: calc(100% - 250px);
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+/* ================== Responsive Sidebar ================== */
+@media (max-width: 992px) {
+    .sidebar {
+        left: -250px;
+    }
+    .sidebar.active {
+        left: 0;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+    .footer {
+        left: 0;
+        width: 100%;
+    }
+    .sidebar-toggle {
+        display: inline-block;
+    }
+}
+
+.sidebar-toggle {
+    color: #2b2b2b;
+    background: none;
+    border: none;
+    font-size: 24px;
+    margin-right: 10px;
+    display: none;
+    cursor: pointer;
+}
+.sidebar-toggle:hover {
+    color: #2b2b2b;
+}
+.sidebar a.active {
+    background-color: #d4af37;  
+    color: #ffffff !important;  
+    font-weight: 600;
+}
+
+.card-stat {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.card-stat i { color: #555; }
+.card-stat h6 { color: #888; margin-bottom: 10px; }
+.card-stat h3 { font-weight: bold; margin-bottom: 5px; }
+
+.chart-card { 
+    background: #fff; 
+    border-radius: 12px; 
+    padding: 20px; 
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1); 
+}
+.text-muted { color: #888; }

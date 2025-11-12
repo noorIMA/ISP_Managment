@@ -1,0 +1,16 @@
+ h2.text-gold {
+        color: #d4af37 !important;
+    }
+    .btn-gold {
+        background-color: #d4af37;
+        color: #fff;
+        border: none;
+        transition: 0.3s;
+    }
+    .btn-gold:hover {
+        background-color: #b9972f;
+        color: #fff;
+    }
+    .form-label {
+        color: #333;
+    }

@@ -1,0 +1,11 @@
+
+        body {
+        background: url("http://localhost:8080/InternetServiceProvidermanagment/assets/img/ISP.jpg") no-repeat center center fixed;
+        background-size: cover;
+        }
+        .login-card {
+        background-color: rgba(255, 255, 255, 0.7) !important; /*للشفافية*/
+        border-radius: 12px;
+        box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+        }
+

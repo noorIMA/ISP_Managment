@@ -1,0 +1,27 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Poppins', sans-serif;
+}
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.15);
+}
+.form-control {
+    border: 1px solid #ddd;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+.form-control:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 4px #d4af37;
+}
+label {
+    color: #333;
+}
+.btn:hover {
+    opacity: 0.9;
+}
